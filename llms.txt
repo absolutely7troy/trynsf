@@ -1,0 +1,39 @@
+# NSF Dental
+
+> NSF Dental (nsfdental.com) is a plain-language, evidence-based resource about nano-silver fluoride (NSF) in dentistry: what it is, how it works, what clinical research shows, how it compares with silver diamine fluoride (SDF), safety and open questions, and where dental professionals can find ClearDefense Silver Fluoride. Content is reviewed by Dr. David Keeton, a dentist in San Antonio, Texas. Information only, not dental advice.
+
+Key facts:
+- Nano-silver fluoride combines silver nanoparticles (antibacterial), fluoride (remineralizes enamel and dentin) and chitosan (a natural polymer that stabilizes the mix and helps it stay on the tooth).
+- It is brushed on by a dental professional in one step, with no drilling and no rinsing.
+- In the largest trial (Quritum et al., 2024, 360 children), 71.3% of lesions were arrested at 12 months with NSF vs 56.3% with 38% SDF; 97.2% of parents were satisfied with appearance after NSF vs 76.1% after SDF.
+- Reviews of randomized trials found NSF works about as well as SDF for arresting cavities in baby teeth and clearly better than placebo. Trials and a 2025 lab study report little or no black staining with NSF.
+- Most published trials are in children and used experimental NSF formulas; long-term silver exposure and formula differences are still being studied.
+- ClearDefense Silver Fluoride (Young Specialties): 0.2% silver nanoparticles (2,000 ppm Ag), 3% sodium fluoride (13,600 ppm F), plant-derived chitosan; indicated for dentinal hypersensitivity in adults; sold only to licensed dental professionals.
+
+## Main page
+- [NSF Dental home](https://nsfdental.com/): quick answers, how NSF works, results, research library, safety, ClearDefense, FAQ
+- [Quick answers](https://nsfdental.com/#answers)
+- [How it works](https://nsfdental.com/#how)
+- [Results at a glance](https://nsfdental.com/#results)
+- [Research library](https://nsfdental.com/#research)
+- [Safety and open questions](https://nsfdental.com/#safety)
+- [ClearDefense Silver Fluoride](https://nsfdental.com/#cleardefense)
+- [FAQ](https://nsfdental.com/#faq)
+- [About Dr. Keeton](https://nsfdental.com/#about)
+
+## Full text
+- [llms-full.txt](https://nsfdental.com/llms-full.txt): the complete page content in plain text, including every study summary with source links
+
+## Research sources
+- [Green-synthesized NSF rebuilds enamel without staining](https://pmc.ncbi.nlm.nih.gov/articles/PMC12293098/): Dentistry Journal, 2025
+- [Nanosilver in dentistry: benefits and safety](https://www.dentistryiq.com/dentistry/article/55308746/nanosilver-in-dentistry-antimicrobial-benefits-clinical-uses-and-safety-considerations): Dentistry IQ, 2025
+- [NSF vs SDF for early childhood cavities](https://pmc.ncbi.nlm.nih.gov/articles/PMC11184862/): BMC Oral Health, 2024
+- [NSF in children, one-year follow-up](https://www.nature.com/articles/s41432-024-00995-8): Evidence-Based Dentistry, 2024
+- [Mapping the dental uses of nanosilver fluoride](https://doi.org/10.5005/jp-journals-10005-2896): Int J Clin Pediatr Dent, 2024
+- [NSF vs SDF in deep cavities in permanent molars](https://bds.ict.unesp.br/index.php/cob/article/download/3956/4809?inline=1): Brazilian Dental Science, 2023
+- [NSF as a caries-arresting agent in children](https://doi.org/10.4103/jisppd.jisppd_224_22): J Indian Soc Pedod Prev Dent, 2022
+- [Effectiveness and child acceptance, NSF vs SDF](https://www.termedia.pl/Cariostatic-efficacy-and-children-acceptance-of-nano-silver-fluoride-versus-silver-diamine-fluoride-a-randomized-controlled-clinical-trial,137,41174,0,1.html): Journal of Stomatology, 2020
+- [A more cautious view of silver formulations](https://doi.org/10.1186/s12903-020-01133-3): BMC Oral Health, 2020
+- [Nano-silver fluoride varnish vs 38% SDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6383905/): J Clin Exp Dent, 2019
+- [The original "silver bullet" trial](https://doi.org/10.1016/j.jdent.2014.05.017): Journal of Dentistry, 2014
+- [ClearDefense vs AdvantageArrest in children](https://clinicaltrials.gov/study/NCT07861321): NCT07861321, Now
