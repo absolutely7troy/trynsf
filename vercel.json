@@ -1,6 +1,28 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "trynsf.vercel.app"
+        }
+      ],
+      "destination": "https://nsfdental.com/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "trynsf-absolutely1.vercel.app"
+        }
+      ],
+      "destination": "https://nsfdental.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
